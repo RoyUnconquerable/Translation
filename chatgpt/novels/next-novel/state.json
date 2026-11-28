@@ -3,14 +3,14 @@
   "novel_id": "next-novel",
   "novel_title": null,
   "branch": "chatgpt/next-novel",
-  "status": "chapter_11_owner_revision_received",
+  "status": "chapter_20_complete_draft_delivered_owner_compiled_english_1_to_19_recorded",
   "source_language": "zh",
   "target_language": "en-US",
   "progress": {
-    "latest_source_seen": 11,
-    "latest_draft_delivered": 11,
+    "latest_source_seen": 20,
+    "latest_draft_delivered": 20,
     "latest_owner_final": 0,
-    "next_translation_chapter": 12
+    "next_translation_chapter": 21
   },
   "chapter_prose_storage": "chat_only",
   "footnote_candidates_required": true,
@@ -26,5 +26,5 @@
     "chapter_ledger": "chatgpt/novels/next-novel/chapters/ledger.tsv"
   },
   "automatic_checker_ready": false,
-  "notes": "Chapters 10 and 11 Chinese source and assistant full drafts delivered in chat. Owner supplied a revised English Chapter 11 on 2026-11-18 with instruction to note changes; choices recorded as scoped for the new novel, not declared owner-final. Chapter 11 source comparison found an omitted fact (old account Spirit Gathering was highest), spoken-to-thought conversion for '就它了', four source display brackets omitted from stat list and an em-dash sound effect; these are REVIEW flags, not new rules. Ch9 Chinese remains unavailable. Chapter prose is chat/attachment only; new-novel mechanical checker remains unconfigured."
+  "notes": "Owner uploaded preferred compiled English manuscript Chapters 1-19 on 2026-11-28 and explicitly instructed using changes for Chapter 20. This is latest novel-specific English exemplar, not an assertion of owner-final or complete bilingual review. Chinese Chapters 12,13,15-19 seen in chat; Chinese Chapter 14 not supplied. Chapter 20 Chinese supplied and full assistant draft delivered in chat after applying owner DOCX preferences; not owner-final. Source mechanics include second aperture and chapter-ending admission of prior killing. Ch11 older open source discrepancy remains. Chapter prose stays in chat/owner document only. Checker for new novel remains unconfigured."
 }

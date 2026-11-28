@@ -28,7 +28,7 @@ source	target	category	status	first_chapter	notes
 碧游坪	Biyou Meadow	place	owner_used	7	Owner's Ch9 English explicitly uses Biyou Meadow for the same Wumeng Mountain meeting site called Biyou Clearing provisionally in Ch7; original Ch9 Chinese not supplied
 护山大阵	mountain-protecting formation	formation	provisional	7	Mist barrier surrounding Dao Sect, rumored to resist eighth-realm cultivators
 长老令牌	Elder's token	artifact	provisional	7	Li Chunsong's waist token permits escort through sect barrier
-神识	spiritual sense	perception	review	3	Earlier discussion favored spiritual sense, but owner Ch3 revised paste still reads divine sense; do not claim final resolution
+神识	divine sense	perception	owner_used	3	Owner compiled English Chapters 3, 12, 13, 16 consistently uses divine sense; resolves prior tentative spiritual sense for this novel, not other projects
 法宝	magical treasure	artifact_category	owner_used	3	Owner Chapter 9 English calls the registered disciple storage token a magical treasure; Chapter 3 Chinese 法宝 supports category, but Ch9 Chinese has not been seen. Distinct from proposed 灵宝
 灵宝	spiritual treasure	artifact_category	provisional	3	Candidate distinct from 法宝 only; not established as separate rank in this novel
 外门执事	Outer Sect Deacon	sect_office	owner_used	8	Chapter 8 Chinese explicitly calls Niu Yuanshan 外门执事, earlier drafted steward; owner's Ch9 English uses Outer Sect Deacon, one of nine
@@ -62,3 +62,25 @@ source	target	category	status	first_chapter	notes
 修行感悟	cultivation insights	technique_notes	owner_used	11	Booklets written by previous disciples; future insights can be added
 人物等级	Character Level	game_panel	owner_used	11	Capitalized stat panel label; values include 0, etc.
 经验值	Experience Points	game_panel	owner_used	11	Panel label capitalized; prose experience points lowercase
+藏书阁	Library Pavilion	location	owner_used	15	Owner compiled English Chapters 15-16; reused for first-floor cultivation-technique archive in Chapter 20
+大长老	Grand Elder	sect_office	owner_used	12	Owner compiled English Chapter 12 onward for Lu Pan; distinguish his separate Law Enforcement Elder position
+问道峰	Dao-Seeking Peak	location	owner_used	12	Owner compiled English Chapters 12, 16, 18
+冲窍丹	Aperture Opening Pill	cultivation_pill	owner_used	12	Owner compiled English Chapter 12-14; created by Dao Ancestor, enables opening previously closed apertures
+冲窍锻体期	Aperture Opening and Body Tempering stage	cultivation_stage	owner_used	13	Formal long name in owner compiled English Chapters 13-14 and 19
+炼器宗师	Artifact Refining Grandmaster	profession_rank	owner_used	14	Owner compiled English Chapters 14 and 16 uses this capitalization for expert rank
+心剑	Heart Sword	spirit_embryo	owner_used	15	Owner compiled English Ch15; sword floating in Chu's sea of consciousness
+剑灵胎	Sword Spirit Embryo	spirit_embryo_category	owner_used	15	Owner compiled English Ch15 for choice under Sword category
+蒙尘中	Covered in Dust	spirit_embryo_status	owner_used	15	Owner compiled English Ch15; status remains until Spirit Embryo reaches 10; not the same as technique stage
+灵胎大成	Major Completion	spirit_embryo_maturity	owner_used	15	Owner Ch15 English describes full maturity at 10 Spirit Embryo points; distinct from spell mastery tier
+识海	sea of consciousness	cultivation_concept	owner_used	15	Owner compiled English Ch15 where Heart Sword floats
+安神香	calming incense	incense	owner_used	15	Owner revised/compiled English Ch15 lowercase descriptive wording; Sixth Elder left it
+辟谷丹	Fasting Pill	pill	owner_used	16	Owner compiled English Ch16; contrast White Flour Fasting Pills that resemble steamed buns
+白面辟谷丹	White Flour Fasting Pill	pill_joke	owner_used	16	Owner compiled English Ch16: bun-based hawker joke
+道祖传承	Dao Ancestor's inheritance	inheritance	owner_used	17	Owner compiled Ch17; nine left, seven found, remaining two later attributed to Han in game-public-beta history
+紫竹林	Purple Bamboo Grove	location	owner_used	17	Inner Sect seclusion site of Seventh Elder Shen Man per Ch17
+红袖招	Beckoning Red Sleeves	brothel	owner_used	18	Owner compiled English Ch18; high-end brothel in Mirror Kingdom imperial capital, Han raised there
+玄黄秘藏	Xuanhuang Secret Treasury	cultivation_concept	owner_used	19	Owner compiled English Ch19; opened inside body once all nine apertures open
+可自由分配经验值	Free Experience Points	game_panel	owner_used	19	Owner compiled English Ch19 for freely allocatable experience points; distinguish cultivation-technique-specific XP
+【信息探测】	Information Probe	game_function	owner_used	3	Owner compiled English Chapters 3, 10 and 19; inline game ability, not necessarily a standalone notification
+天、地、玄、黄	Heaven, Earth, Profound, Yellow	technique_grade	provisional	20	Four grades descending from Heaven to Yellow in Chapter 20; first floor Library Pavilion nested test zones
+功法感悟	cultivation insights	cultivation_notes	owner_used	11	Owner compiled English Chapters 11 and 16 for cultivation-note booklet
