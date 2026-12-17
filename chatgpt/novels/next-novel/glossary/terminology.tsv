@@ -84,3 +84,13 @@ source	target	category	status	first_chapter	notes
 【信息探测】	Information Probe	game_function	owner_used	3	Owner compiled English Chapters 3, 10 and 19; inline game ability, not necessarily a standalone notification
 天、地、玄、黄	Heaven, Earth, Profound, Yellow	technique_grade	provisional	20	Four grades descending from Heaven to Yellow in Chapter 20; first floor Library Pavilion nested test zones
 功法感悟	cultivation insights	cultivation_notes	owner_used	11	Owner compiled English Chapters 11 and 16 for cultivation-note booklet
+楚陪玩	Gaming Companion Chu	nickname	owner_used	22	P5 narrator nickname for Chu Huaixu. Preserve capitalization.
+陪玩	gaming companion	occupation	owner_used	22	P70 paid gaming role. Use the longer nickname when the source names Chu that way.
+开号	account opener	gaming_role	owner_used	22	P70 working as an account opener in Borrowing a Sword. Scope to this work, distinct from rolling a character or ordinary account creation.
+八荒游龙	Eight Desolates Roaming Dragon	martial_form	owner_used	21	Ch21 editing excerpt and Ch22 P1,19,105. Same form in heading, instruction and final spoken reveal. Use roman type.
+《天地无极八卦掌》	Boundless Heaven and Earth Eight Trigrams Palm	martial_art	owner_used	21	Ch21 draft attestation. Owner Ch22 P58 fixes the full name. Preserve the short Eight Trigrams Palm where abbreviated.
+迷雾飞花	Flying Flowers in the Mist	martial_form	owner_used	22	P61 Liu Chengqi calls out this form.
+掌心雷动	Thunder in the Palm	martial_form	owner_used	22	P71 Liu Chengqi calls out this form.
+天地无极	Boundless Heaven and Earth	martial_form	owner_used	22	P79-80 final form of Liu Chengqi's palm art. Keep the full art and its final form distinct.
+普通攻击	Basic Attack	game_action	owner_used	22	P73 mock skill call in Chu's thoughts. Capitalization applies to the game action.
+《摆出嫌弃的表情露出胖次》	I Want You to Show Me Your Panties with a Disgusted Face	anime_title	owner_used	22	P12 owner's title for this reference. The following thought echoes the disgusted expression.

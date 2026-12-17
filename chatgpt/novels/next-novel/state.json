@@ -3,14 +3,14 @@
   "novel_id": "next-novel",
   "novel_title": null,
   "branch": "chatgpt/next-novel",
-  "status": "chapter_20_complete_draft_delivered_owner_compiled_english_1_to_19_recorded",
+  "status": "chapter_22_owner_edits_recorded",
   "source_language": "zh",
   "target_language": "en-US",
   "progress": {
-    "latest_source_seen": 20,
-    "latest_draft_delivered": 20,
+    "latest_source_seen": 22,
+    "latest_draft_delivered": 22,
     "latest_owner_final": 0,
-    "next_translation_chapter": 21
+    "next_translation_chapter": 23
   },
   "chapter_prose_storage": "chat_only",
   "footnote_candidates_required": true,
@@ -26,5 +26,5 @@
     "chapter_ledger": "chatgpt/novels/next-novel/chapters/ledger.tsv"
   },
   "automatic_checker_ready": false,
-  "notes": "Owner uploaded preferred compiled English manuscript Chapters 1-19 on 2026-11-28 and explicitly instructed using changes for Chapter 20. This is latest novel-specific English exemplar, not an assertion of owner-final or complete bilingual review. Chinese Chapters 12,13,15-19 seen in chat; Chinese Chapter 14 not supplied. Chapter 20 Chinese supplied and full assistant draft delivered in chat after applying owner DOCX preferences; not owner-final. Source mechanics include second aperture and chapter-ending admission of prior killing. Ch11 older open source discrepancy remains. Chapter prose stays in chat/owner document only. Checker for new novel remains unconfigured."
+  "notes": "Use the owner edits to Ch22 (2026-12-17) and the compiled Ch1-19 English (2026-11-28) for this book. Source and chat draft for Ch22 verified. Editing guidance does not imply owner-final approval. Ch21 has earlier draft evidence only in this review. See the ledger for gaps, including Ch14 Chinese, and the Ch11 review notes. Ch20 Chinese and chat draft recorded. Resolve routine new terms automatically for later editing. Chapter prose stays outside Git. The shared checker still defaults to the earlier novel."
 }

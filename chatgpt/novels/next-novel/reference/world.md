@@ -48,8 +48,11 @@ Only record new-novel facts established on page. Earlier novel lore is excluded.
 - Ch17: Dao Sect progression is registered disciple at Aperture Opening stage, Outer Sect disciple at first realm, possible Inner Sect admission at third realm. Han is remembered by Chu as holding two Dao Ancestor inheritances in the future public-beta storyline, not yet obtained in current story.
 - Ch19: Freely spendable player XP and cultivation-technique-generated XP are distinct. Chu gains 9 dedicated experience per full circulation of Sword Refining Art, while the second aperture upgrade requires 140 XP. Pain challenges sustained mental focus. Han finds Ice Purity Art refreshing and opens a second aperture with ease.
 
-## Chapter 20 mechanics and practical skills
+## Practical combat and cultivation (Ch20, Ch22)
 
 - Sword Refining Art cultivation now has a demonstrated safe daily endurance ceiling for Chu of three full cycles, not an absolute universal cap; his additional Physique point does not erase the pain. Three sessions at 9 technique XP plus his existing free pool close the 140-point second-aperture cost. Each level-up condenses the accumulated painful cultivation experience.
 - Registered disciples with nine opened apertures may enter the first floor of Outer Sect's Library Pavilion for first-realm techniques. Four nested grades are Heaven > Earth > Profound > Yellow, and formations guard the tiers. Passage requires physical force rather than external spiritual power, which Aperture Opening disciples cannot retain.
 - Body-tempering practitioners may have a physical edge in this test, but average physical cultivators progress slowly, while the Profound Yin Physique distributes Aperture Opening Pill effects efficiently. Other pills and medicinal baths can help but have limited benefit during Aperture Opening and cost money. Technical combat moves, which are paid to learn, can improve force delivery and access to better techniques.
+
+- Ch22 P47-49: The Outer Sect forbids private fights. Liu acts as if he has protection, but no backer or exemption is established.
+- Ch22 P66-73,79-80: Six open apertures describe Liu. Chu has the extra Physique point, internal and external cultivation through the Sword Refining Art, precise body control and extensive low-level combat experience as an account opener. The punch uses no named skill. Boundless Heaven and Earth is the final form of the palm art.
